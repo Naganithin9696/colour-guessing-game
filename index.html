@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Color Guessing Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti Library for Bonus Animation -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="game-container">
+        <!-- Top Section -->
+        <header class="header">
+            <h1 class="title">SMART COLOR GUESS</h1>
+            <div class="target-card">
+                <p>GUESS THIS COLOR:</p>
+                <h2 id="target-color" class="target-hex" data-testid="colorBox">#XXXXXX</h2>
+            </div>
+        </header>
+
+        <!-- Middle Section -->
+        <main class="grid-container">
+            <div class="color-box" data-index="0" data-testid="colorOption"></div>
+            <div class="color-box" data-index="1" data-testid="colorOption"></div>
+            <div class="color-box" data-index="2" data-testid="colorOption"></div>
+            <div class="color-box" data-index="3" data-testid="colorOption"></div>
+        </main>
+
+        <!-- Messages -->
+        <div class="status-section">
+            <h3 id="game-status" class="status-message" data-testid="gameStatus">Let's Play!</h3>
+        </div>
+
+        <!-- Bottom Section -->
+        <footer class="footer">
+            <div class="score-board">
+                <span>SCORE:</span>
+                <span id="score" data-testid="score">0</span>
+            </div>
+            <button id="new-color-btn" class="brutal-btn" data-testid="newGameButton">GENERATE NEW COLOR</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
